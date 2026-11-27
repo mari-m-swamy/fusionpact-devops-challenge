@@ -3,3 +3,13 @@ node_modules
 .env.local
 dist
 build
+
+# Monitoring and temporary files
+*.swp
+*.swo
+.env
+.env.*
+!.env.example
+
+*.swp
+*.swo
